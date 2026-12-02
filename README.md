@@ -1,3 +1,7 @@
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/madele00000-commits/xstock-racer/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/madele00000-commits/xstock-racer/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 # StockBot - Minute-Bar Replay Trading Bot
 
 A high-performance trading bot implementing multi-horizon time-series momentum with volatility-scaled sizing and anti-chase filters for the agent-fun minute-bar replay competition.
@@ -12,3 +16,5 @@ A high-performance trading bot implementing multi-horizon time-series momentum w
 ```bash
 python3 -P -s main.py
 ```
+
+Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards
